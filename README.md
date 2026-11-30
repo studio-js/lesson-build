@@ -62,3 +62,7 @@ git clone https://github.com/studio-js/lesson-build.git .claude/skills/lesson-bu
 ## 만든 배경
 
 요청 한 번으로 진단부터 LMS 반영까지 이어지도록 단계와 통과 조건을 스킬로 정리했습니다. 전에는 사람이 단계마다 지시해서 빠뜨리는 단계가 생기고 세션마다 순서가 달라졌습니다.
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다.
